@@ -1,0 +1,45 @@
+[
+  {
+    "id": "1",
+    "name": "X",
+    "feeStructure": {
+      "type": "percentage",
+      "percentage": 10
+    },
+    "conditionMapping": {
+      "New": "New",
+      "Good": "Good",
+      "Usable": "Scrap",
+      "Scrap": "Scrap"
+    }
+  },
+  {
+    "id": "2",
+    "name": "Y",
+    "feeStructure": {
+      "type": "mixed",
+      "percentage": 8,
+      "fixed": 2
+    },
+    "conditionMapping": {
+      "New": "3 stars",
+      "Good": "2 stars",
+      "Usable": "1 star",
+      "Scrap": "1 star"
+    }
+  },
+  {
+    "id": "3",
+    "name": "Z",
+    "feeStructure": {
+      "type": "percentage",
+      "percentage": 12
+    },
+    "conditionMapping": {
+      "New": "New",
+      "Good": "As New",
+      "Usable": "Good",
+      "Scrap": null
+    }
+  }
+]

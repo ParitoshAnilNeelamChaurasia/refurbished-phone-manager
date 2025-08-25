@@ -1,0 +1,18 @@
+[
+  {
+    "id": "1756093375689",
+    "model": "s23 ultra",
+    "brand": "samsung",
+    "condition": "New",
+    "specifications": {
+      "storage": "512gb",
+      "color": "black",
+      "ram": "12gb"
+    },
+    "stock": 1,
+    "basePrice": 454.99,
+    "tags": [],
+    "createdAt": "2025-08-25T03:42:55.689Z",
+    "updatedAt": "2025-08-25T03:42:55.689Z"
+  }
+]
